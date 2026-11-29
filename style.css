@@ -1,0 +1,192 @@
+
+/* GENERAL PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* Page headings */
+
+h2 {
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+
+/* FORM DESIGN
+   Login, Register & Update */
+
+.form-card {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input[readonly] {
+    background-color: #e2e8f0;
+}
+
+
+/* REGISTER LINK */
+
+.register-link {
+    margin-top: 25px;
+    margin-bottom: 0;
+    text-align: left;
+    font-size: 14px;
+}
+
+
+/* BUTTON DESIGN */
+
+input[type="submit"],
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* USERS MANAGEMENT TABLE */
+
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tr:hover {
+    background-color: #eff6ff;
+}
+
+
+/* LINKS */
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* MESSAGES */
+
+.message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #dc2626;
+}
+
+.success {
+    color: #15803d;
+}
+
+
+/* LOGOUT LINK */
+
+.logout {
+    display: block;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: right;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+}
